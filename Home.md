@@ -1,8 +1,8 @@
 Welcome to the Birch wiki!
 
-To get started check out the brief terminology list [Terminology](https://github.com/VistianOpenSource/Birch/wiki/Terminology )
+To get started check out the brief [Terminology](https://github.com/VistianOpenSource/Birch/wiki/Terminology )
 
-A brief overview of how the UI is constructed can be found in [How it works](https://github.com/VistianOpenSource/Birch/wiki/How-it-works) 
+A brief overview of how the UI is constructed [How it works](https://github.com/VistianOpenSource/Birch/wiki/How-it-works) 
 
 More details on Primitives and their reliance on Attributes [Primitive & Attributes](https://github.com/VistianOpenSource/Birch/wiki/Primitives-&-Attributes)
 
