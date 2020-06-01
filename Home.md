@@ -1,4 +1,4 @@
-Welcome to the Birch wiki!
+Welcome!
 
 To get started check out the brief [Terminology](https://github.com/VistianOpenSource/Birch/wiki/Terminology )
 
