@@ -10,6 +10,6 @@ Composite and stateful components, the building blocks of user interfaces [Compo
 
 How reflection is used [Reflection & Expressions](https://github.com/VistianOpenSource/Birch/wiki/Reflection-&-Expressions)
 
-Collections and the supporting classes. [Collections](https://github.com/VistianOpenSource/Birch/wiki/Collections)
+Collections and the supporting classes [Collections](https://github.com/VistianOpenSource/Birch/wiki/Collections)
 
 Transactions and how they are used and hidden https://github.com/VistianOpenSource/Birch/wiki/Transactions.
