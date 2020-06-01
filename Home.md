@@ -12,4 +12,6 @@ How reflection is used [Reflection & Expressions](https://github.com/VistianOpen
 
 Collections and the supporting classes [Collections](https://github.com/VistianOpenSource/Birch/wiki/Collections)
 
-Transactions and how they are used and hidden https://github.com/VistianOpenSource/Birch/wiki/Transactions.
+Transactions and how they are used [Transactions](https://github.com/VistianOpenSource/Birch/wiki/Transactions).
+
+Code generation.  
