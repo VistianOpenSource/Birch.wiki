@@ -1,6 +1,6 @@
 Whilst the specification of primitive elements doesn't specify how they are actually implemented, some helper classes exist which utilise reflection and expression parsing to make ones life easier.
 
-The class **BasePrimitive** relies on reflection to provide automatic access to properties, methods and events of the associated view/control. This reflection is performed either on first reference of the control, or demand when certain properties are referenced.
+The class **BasePrimitive** relies on reflection to provide automatic access to properties, methods and events of the associated view/control. This reflection is either performed for the whole class on first reference or partially when certain properties are referenced.
 
 The use of reflection means that 3rd party controls can be easily integrated without usage of a code generator. For example Pancake, a Xamarin forms component, can be utilised with code like the following:
 
