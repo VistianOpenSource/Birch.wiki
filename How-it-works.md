@@ -2,9 +2,9 @@ Birch is in essence a library that does nothing more comparing state between two
 
 For a user interface, Birch has three phases:
 
-Layout - the users code creates the **Primitive** instances which specify what the user interface is.
-Compare - the primitive instances from the Layout phase are compared against the layout this is currently presented to the user. Any differences observed are calculated and added to a sequence of transactions.
-Commit - The sequence of transactions are applied against the actual user interface.
+* **Layout** - the users code creates the **Primitive** instances which specify what the user interface is.
+* **Compare** - the primitive instances from the Layout phase are compared against the layout this is currently presented to the user. Any differences observed are calculated and added to a sequence of transactions.
+* **Commit** - The sequence of transactions are applied against the actual user interface.
 
 ## Layout
 
