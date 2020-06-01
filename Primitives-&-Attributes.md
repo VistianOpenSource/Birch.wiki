@@ -25,21 +25,21 @@ What this means in practice is there are very few classes actually used to repre
 A typical extension method highlighting this, utilising the interface **IReflectedPrimitive**.
 
 ~~~~
-        private static readonly Attribute<System.Boolean> Attribute_Boolean_BaselineAligned = AttributeReflectionHelper.ResolveFor<Android.Widget.LinearLayout, System.Boolean>
+private static readonly Attribute<System.Boolean> Attribute_Boolean_BaselineAligned = AttributeReflectionHelper.ResolveFor<Android.Widget.LinearLayout, System.Boolean>
         (v => v.BaselineAligned);
 
 
-        public static TControl BaselineAligned<TControl>(this TControl component, System.Boolean pBaselineAligned)  where TControl:IReflectedPrimitive<Android.Widget.LinearLayout>
+public static TControl BaselineAligned<TControl>(this TControl component, System.Boolean pBaselineAligned)  where TControl:IReflectedPrimitive<Android.Widget.LinearLayout>
+    {
+        if (Components.Primitives.NeverInclude)   
         {
-            if (Components.Primitives.NeverInclude)   
-            {
-                Android.Widget.LinearLayout t = default;
-                t.BaselineAligned = default;
-            }
-
-            component.Attributes.SetAttribute(Attribute_Boolean_BaselineAligned,pBaselineAligned);
-            return component;
+            Android.Widget.LinearLayout t = default;
+            t.BaselineAligned = default;
         }
+
+        component.Attributes.SetAttribute(Attribute_Boolean_BaselineAligned,pBaselineAligned);
+        return component;
+    }
 ~~~~
 
 Unless you are onboarding a new platform or looking to write your own attributes you typically don't have to worry about this.
