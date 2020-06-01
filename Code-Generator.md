@@ -1,4 +1,4 @@
-Whilst not strictly needed, the code generator allows for more performant, compact code for the creation of code.
+Whilst not strictly needed, the code generator allows for more performant, compact code for the creation of code. For example the default Android templates include all of the necessary code to ensure that full linking can be used, significantly reducing the size of the application.
 
 The code generator has two distinct modes of operation:
 
@@ -98,6 +98,89 @@ Sample handlebars template file
     {{#each Methods}}
     {{> (lookup Template) }}
     {{/each}}
+~~~~
+
+Sample specification file (part):
+
+~~~~
+{
+  "configuration": {
+    "namespace": "Birch.Views",
+    "templates": [
+      {
+        "name": "main",
+        "type": "Basic",
+        "source": "File",
+        "path": "Templates\\main.hbs"
+      },
+      {
+        "name": "layout",
+        "type": "Partial",
+        "source": "File",
+        "path": "Styles\\Extension\\Templates\\androidLayout.hbs"
+      },
+      {
+        "name": "extension",
+        "type": "Partial",
+        "source": "File",
+        "path": "Styles\\Extension\\Templates\\extension.hbs"
+      },
+      {
+        "name": "attributeByReflection",
+        "source": "File",
+        "type": "Partial",
+        "path": "Styles\\Extension\\Templates\\attributeByReflection.hbs"
+      },
+      {
+        "name": "eventByReflection",
+        "source": "File",
+        "type": "Partial",
+        "path": "Styles\\Extension\\Templates\\eventByReflection.hbs"
+      },
+      {
+        "name": "methodByReflection",
+        "source": "File",
+        "type": "Partial",
+        "path": "Styles\\Extension\\Templates\\methodByReflection.hbs"
+      }
+    ],
+    "rootTemplate": "main",
+    "defaultOutputType": "Extension",
+    "outputTypes": [
+      {
+        "name": "Extension",
+        "type": "Birch.Generator.Styles.Extension.ModelFactory",
+        "assembly": "Birch.Generator, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+      }
+    ]
+  },
+  "types": [
+    {
+      "type": "Android.Widget.GridLayout",
+      "output": {
+        "methodArguments": [],
+        "methodName": "GridLayout",
+        "generationType": "Extension",
+	"template" : "layout"
+      },
+      "properties": [
+        {
+          "source": "AlignmentMode"
+        },
+        {
+          "source": "ColumnCount"
+        },
+        {
+          "source": "ColumnOrderPreserved"
+        },
+        {
+          "source": "Orientation"
+        },
+        {
+          "source": "RowCount",
+          "isCollection": false
+        },
+
 ~~~~
 
 Sample specification and template files for the core native Android controls and Xamarin Forms are provided in the solution.
