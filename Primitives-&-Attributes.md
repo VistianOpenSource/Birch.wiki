@@ -22,7 +22,7 @@ Birch, rightly or wrongly, takes a different approach.
 
 What this means in practice is there are very few classes actually used to represent the user interface. Instead co-variant interface definitions in extension methods are used to select the relevant properties/methods/events when the user is creating their user interface.
 
-A typical extension method highlighting this, utilising the interface **IReflectedPrimitive**.
+A typical extension method utilising the interface **IReflectedPrimitive**.
 
 ~~~~
 private static readonly Attribute<System.Boolean> Attribute_Boolean_BaselineAligned = AttributeReflectionHelper.ResolveFor<Android.Widget.LinearLayout, System.Boolean>
