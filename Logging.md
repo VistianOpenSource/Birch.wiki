@@ -1,6 +1,4 @@
-Birch doesn't dictate a specific approach to logging, instead it looks to leverage existing logging approaches.
-
-In this case it utilises the existing Microsoft logging code. 
+Birch looks to leverage existing logging approaches, allow developers plumb their own logging solutions into it. Specifically it looks to utilise the interfaces defined within the Microsoft logging solution.
 
 Logging is specified as part of the environment setup, for example:
 
