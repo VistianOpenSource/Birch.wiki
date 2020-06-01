@@ -16,6 +16,7 @@ How to setup your environment [Environment Setup](https://github.com/VistianOpen
 
 How to control logging [Logging](https://github.com/VistianOpenSource/Birch/wiki/Logging) and fine tune your logging content [Logging Scope](https://github.com/VistianOpenSource/Birch/wiki/Logging-Scope)
 
+When things go wrong, [Exceptions & Error Handling](https://github.com/VistianOpenSource/Birch/wiki/Error-Handling)
 Collections and the supporting classes [Collections](https://github.com/VistianOpenSource/Birch/wiki/Collections)
 
 Transactions and how they are used [Transactions](https://github.com/VistianOpenSource/Birch/wiki/Transactions).
