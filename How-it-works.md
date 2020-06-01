@@ -1,4 +1,4 @@
-Birch is in essence a library that does nothing more comparing state between two objects and when it finds differences it then applies changes to transition an object from one state to another.
+Birch is in essence a library that does nothing more than comparing the state between two objects, finds differences and then applies changes to transition an object from one state to another.
 
 For a user interface, Birch has three phases:
 
