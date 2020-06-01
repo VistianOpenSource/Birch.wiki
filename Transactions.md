@@ -1,6 +1,6 @@
 During the compare phase the changes that need to be made to the UI are store as a sequence of actions.
 
-These changes are held within a Transaction. These actions are passed to the code which is responsible for the commit phase and then potentially tries to apply them.
+These changes are held within a Transaction. These actions are passed to the code which is responsible for the commit phase and it then looks to apply them.
 
 Transactions typically are hidden from the developer unless they are bringing on a new platform or are performing integration with complex views; all of the standard mappers automatically wrap their calls within transactions so calls to Update attributes and Shadows do it transparently.
 
