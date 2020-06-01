@@ -11,17 +11,17 @@ If this code hasn't been executed prior to usage of the library, you will receiv
 ~~~~
 var pe = PlatformEnvironment.Instance;
 
-var builder=pe.CreateEnvironmentBuilder();
 
-var loggerFactory = LoggerFactory.Create(b => b.AddProvider(new Microsoft.Extensions.Logging.Debug.DebugLoggerProvider()));
-            var logger = loggerFactory.CreateLogger("Birch");
+var loggerFactory = LoggerFactory.Create(b => b.AddProvider(new  Microsoft.Extensions.Logging.Debug.DebugLoggerProvider()));
+var logger = loggerFactory.CreateLogger("Birch");
 
-builder.With(Settings.LoggingRules, builder.With(Settings.LoggingRules, new LoggingRulesList(){Rule.For(Categories.Reflection),Rule.For(Categories.Collections)});
-builder.With(Settings.Logging, logger);
-builder.With<LayoutCompletedHandler>(Settings.LayoutMetrics, (metrics) =>
-    {
-        Logging.Instance.LogInformation(LayoutMetricsFormatter.Format(metrics));
-    });
+var builder=pe.CreateEnvironmentBuilder()
+        .With(Settings.LoggingRules, new LoggingRulesList({Rule.For(Categories.Reflection), Rule.For(Categories.Collections)});
+        .With(Settings.Logging, logger);
+        .With<LayoutCompletedHandler>(Settings.LayoutMetrics, (metrics) =>
+        {
+            Logging.Instance.LogInformation(LayoutMetricsFormatter.Format(metrics));
+        });
 
 builder.Create();
 
