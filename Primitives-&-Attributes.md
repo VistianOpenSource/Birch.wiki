@@ -16,9 +16,9 @@ For the typical class hierarchy that exists within object oriented user interfac
 
 Birch, rightly or wrongly, takes a different approach.
 
-1. All of the properties of each primitive is held within a dictionary.
+1. All of the properties of each primitive is held within a single dictionary.
 1. When a comparison is made, these dictionaries are compared.
-1. For each dictionary difference, the appropriate attribute 'mapper' is used to apply the changes.
+1. For each dictionary entry difference, the appropriate attribute 'mapper' is used to apply the changes.
 
 What this means in practice is there are very few classes actually used to represent the user interface. Instead co-variant interface definitions in extension methods are used to select the relevant properties/methods/events when the user is creating their user interface.
 
