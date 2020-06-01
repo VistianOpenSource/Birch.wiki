@@ -1,4 +1,4 @@
-A shadow is a virtual representation of a platform user interface element. 
+A **shadow** is a virtual representation of a platform user interface element. 
 
 A shadow mirrors the user interface element, and provides for storage of additional information against the actual user interface element.
 
