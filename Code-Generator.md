@@ -1,11 +1,11 @@
-Whilst not strictly needed, the code generator allows for more performant, compact code for the creation of code. For example the default Android templates include all of the necessary code to ensure that full linking can be used, significantly reducing the size of the application.
+Whilst not strictly needed, the code generator allows for more performant, compact code. For example the default Android templates include all of the necessary code to ensure that full linking can be used, significantly reducing the size of the application.
 
 The code generator has two distinct modes of operation:
 
 * Specification file generation
 * Code generation
 
-The specification file is a json file which tells the code generator which classes/properties/methods and events are to have code generated for them. The specification file can be automatically generated for a specified assembly, so all the user has to do is edit this file and them re-use it.
+The specification file is a Json file which tells the code generator which classes/properties/methods and events are to have code generated for them. The specification file can be automatically generated for a specified assembly, so all the user has to do is edit this file and them re-use it.
 
 Code generation takes a specification file and generate the relevant code. To provide for flexible code generation handle-bars is used for the code generation templates.
 
