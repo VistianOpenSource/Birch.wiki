@@ -7,7 +7,7 @@ The code generator has two distinct modes of operation:
 
 The specification file is a Json file which tells the code generator which classes/properties/methods and events are to have code generated for them. The specification file can be automatically generated for a specified assembly, so all the user has to do is edit this file and then re-use it with the code generator.
 
-Code generation takes a specification file and generate the relevant code. To provide for flexible code generation handle-bars is used for the code generation templates.
+Code generation takes a specification file and generate the relevant code. To provide for flexible code generation **handlebars** is used for the code generation templates.
 
 The commands currently available are:
 
