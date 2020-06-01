@@ -8,9 +8,9 @@ Stateful components have a 'model' associated with them that is provided to thei
 
 The current state of all stateful components in held in a single state container associated with the **BuildContext**. Whenever a stateful container is required to be laid out, the current state is looked up from this context and then used.
 
-Stateful components can signal that their state has changed through a single call to **SetState**. This automatically increments the mutation counter, a counter of the number of total state mutations that have occurred and the state is then stored. At its leisure, the framework observes this change in state and begins the process of performing a layout.
+Stateful components can signal that their state has changed through a single call to **SetState**. This automatically increments the mutation counter (a count of the total number of state mutations that have occurred)  and the state is then stored. At its leisure, the framework observes this change in state and begins the process of performing a layout.
 
-It should be noted that the mutation counter is used to verify whether proposed layout changes at the commit phase should in-fact be committed, and that other changes to state haven't been made prior to the user interface being updated.
+It should be noted that the mutation counter is used to verify whether proposed layout changes at the commit phase should in-fact be committed given that other changes to state haven't been made prior to the user interface being updated.
 
 
 
