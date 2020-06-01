@@ -1,6 +1,6 @@
 Birch allows for customization of error handling.
 
-It is expected that standard application errors are handled by the users code and presented appropriately but for uncaught exceptions or for those which have been raised by the user interface code, the **IBuildErrorPolicy** can be changed during environment creation to alter the applications behaviour. 
+It is expected that standard application errors are handled by the users code and presented appropriately, but for uncaught exceptions or for those which have been raised by the user interface code, the **IBuildErrorPolicy** can be changed during environment creation to alter the applications behaviour. 
 
 As a general rule, once your application has got this far, its a pretty unrecoverable event!
 
