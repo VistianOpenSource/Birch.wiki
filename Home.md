@@ -22,4 +22,4 @@ Collections and the supporting classes [Collections](https://github.com/VistianO
 
 Transactions and how they are used [Transactions](https://github.com/VistianOpenSource/Birch/wiki/Transactions).
 
-Code generation [Code Generator](https://github.com/VistianOpenSource/Birch/wiki/Code-Generator)
+Getting generation [Code Generator](https://github.com/VistianOpenSource/Birch/wiki/Code-Generator)
