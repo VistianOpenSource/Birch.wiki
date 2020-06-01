@@ -1,6 +1,6 @@
 A user interface is specified as a collection of **Primitive** elements. This could however be created either as purely Primitive elements or composite components which create primitive elements during the layout phase.
 
-Composite components during the layout phase create the primitive elements which represent them. There is a logical separation between a composite component and its layout but typically they are both implemented within the same class. A **LayoutResolver** is used to map between a composite instance and the **PerformLayout** implementation.  This is typically hidden from the developer, all they have to do is provide the **PerformLayout** method and the library will do the result.
+Composite components during the layout phase create the primitive elements which represent them. There is a logical separation between a composite component and its layout but typically they are both implemented within the same class. A **LayoutResolver** is used to map between a composite instance and the **PerformLayout** implementation.  This is typically hidden from the developer, all they have to do is provide the **PerformLayout** method and the library will do the rest.
 
 Stateful components, are composite components but which have state which persists across layouts e.g. think of a class querying a remote API once a second and updating the user interface.
 
