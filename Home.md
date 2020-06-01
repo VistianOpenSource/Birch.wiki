@@ -23,3 +23,5 @@ Collections and the supporting classes [Collections](https://github.com/VistianO
 Transactions and how they are used [Transactions](https://github.com/VistianOpenSource/Birch/wiki/Transactions).
 
 Smaller, terse code with the [Code Generator](https://github.com/VistianOpenSource/Birch/wiki/Code-Generator)
+
+Credit where credit's due [Credits](https://github.com/VistianOpenSource/Birch/wiki/Credits)
