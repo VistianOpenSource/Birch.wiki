@@ -4,7 +4,7 @@ Composite components during the layout phase create the primitive elements which
 
 Stateful components, are composite components but have state which persists across layouts e.g. think of a class querying a remote API once a second and updating the user interface.
 
-Stateful components have a 'model' associated with them which is what is provided to their associated PerformLayout method.  The models _should_ be immutable but this isn't mandatory.  It is highly preferable that models implement **ICloneable**, but this isn't mandatory, the framework will attempt to clone the model. Roll on C# 9, this problem will go away!
+Stateful components have a 'model' associated with them that is provided to their associated **PerformLayout** method.  The models _should_ be immutable, but this isn't currently mandatory.  It is highly preferable that models implement **ICloneable**, but this isn't mandatory, the framework will attempt to clone the model. Roll on C# 9, this problem will go away!
 
 The current state of all stateful components in held in a single state container associated with the **BuildContext**. Whenever a stateful container is required to be laid out, the current state is looked up from this context and then used.
 
