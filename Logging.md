@@ -1,6 +1,6 @@
-Logging is an area in which many different solutions exist often meeting many different requirements.
+Birch doesn't dictate a specific approach to logging, instead it looks to leverage existing logging approaches.
 
-Instead of looking to dictate a logging approach, Birch instead looks to leverage an existing logging approach. In this case it utilises the existing Microsoft logging code. 
+In this case it utilises the existing Microsoft logging code. 
 
 Logging is specified as part of the environment setup, for example:
 
@@ -10,4 +10,10 @@ var logger = loggerFactory.CreateLogger("Birch");
 
 builder.With(Settings.Logging, logger);
 ...
+~~~~
+
+To use Logging within code, the static class **Logging** is used, for example
+
+~~~~
+Logging.Instance.LogInformation($"Booted");
 ~~~~
