@@ -59,8 +59,10 @@ Options:
   --t, --typeFilter <typeFilter>           The optional type filter e.g. 'typeDefinition.FullName.Contains(".Widget")'
                                            to only include types that have .Widget in its full type name.
   --m, --methodFilter <methodFilter>       The optional method filter e.g. 'method.Name.StartsWith("On")'
+  --te, --templateExport <Embed|File>      The way in which templates are exported, either 'Embed' or 'File'.
+  --templates <templates>                  The default platform templates to be included in the specification file:
+                                           Android,iOS or XamarinForms.
   -?, -h, --help                           Show help and usage information
-
 ~~~~
 
 Sample handlebars template file
